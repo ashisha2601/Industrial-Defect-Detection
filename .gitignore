@@ -1,0 +1,121 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+.env.development
+env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+
+# React build
+frontend/build/
+frontend/dist/
+
+# Uploads and temporary files
+backend/uploads/*
+!backend/uploads/.gitkeep
+temp/
+tmp/
+
+# Large Dataset (MVTec-AD)
+# The dataset is 4.9GB - too large for GitHub
+# Users should download it separately from the official source
+**/mvtec-ad/
+Defect Detection and Operational Impact/mvtec-ad/
+
+# Model files are handled by Git LFS
+# *.pth
+# *.pkl  
+# *.keras
+# *.h5
+# *.onnx
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# PyTorch
+*.pth
+
+# TensorFlow
+*.pb
+*.h5
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Database
+*.db
+*.sqlite3
+
+# Documentation builds
+docs/_build/
+site/
